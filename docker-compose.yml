@@ -32,7 +32,7 @@ services:
       - appnet
 
   cassandra:
-    image: cassandra:4
+    image: cassandra:4.1
     ports:
       - "9042:9042"
     environment:

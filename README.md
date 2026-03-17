@@ -92,7 +92,7 @@ Run these from your host terminal (no need to `docker exec` into the app contain
 **Interactive shell (open mongosh inside the container):**
 
 ```bash
-docker exec -it python-api-mongodb-1 mongosh
+docker exec -it libri-mongodb-1 mongosh
 ```
 
 Then at the `mongosh>` prompt:
